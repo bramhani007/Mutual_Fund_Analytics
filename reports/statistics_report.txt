@@ -1,0 +1,67 @@
+======================================================================
+Fund Master
+======================================================================
+            amfi_code       fund_house                                scheme_name category  ... min_lumpsum_amount   fund_manager risk_category sebi_category_code
+count       40.000000               40                                         40       40  ...          40.000000             40            40                 40
+unique            NaN               10                                         40        2  ...                NaN             29             5                  9
+top               NaN  SBI Mutual Fund  SBI Bluechip Fund - Regular Plan - Growth   Equity  ...                NaN  Sohini Andani      Moderate               EC01
+freq              NaN                5                                          1       34  ...                NaN              2            16                 14
+mean    120247.000000              NaN                                        NaN      NaN  ...        1277.500000            NaN           NaN                NaN
+std      14534.998667              NaN                                        NaN      NaN  ...        1082.847031            NaN           NaN                NaN
+min     100016.000000              NaN                                        NaN      NaN  ...         100.000000            NaN           NaN                NaN
+25%     118632.750000              NaN                                        NaN      NaN  ...        1000.000000            NaN           NaN                NaN
+50%     119551.500000              NaN                                        NaN      NaN  ...        1000.000000            NaN           NaN                NaN
+75%     120842.250000              NaN                                        NaN      NaN  ...        1000.000000            NaN           NaN                NaN
+max     149324.000000              NaN                                        NaN      NaN  ...        5000.000000            NaN           NaN                NaN
+
+[11 rows x 15 columns]
+
+======================================================================
+NAV History
+======================================================================
+           amfi_code                           date           nav
+count   46000.000000                          46000  46000.000000
+mean   120247.000000  2024-03-16 12:00:00.000000256    269.570265
+min    100016.000000            2022-01-03 00:00:00     26.136600
+25%    118632.750000            2023-02-08 00:00:00     69.170425
+50%    119551.500000            2024-03-16 12:00:00    122.732150
+75%    120842.250000            2025-04-23 00:00:00    260.338675
+max    149324.000000            2026-05-29 00:00:00   4268.549700
+std     14352.317221                            NaN    577.187060
+
+======================================================================
+Investor Transactions
+======================================================================
+       investor_id transaction_date      amfi_code transaction_type     amount_inr   state  ... city_tier age_group gender annual_income_lakh  payment_mode kyc_status
+count        32778            32778   32778.000000            32778   32778.000000   32778  ...     32778     32778  32778       32778.000000         32778      32778
+unique        5000              516            NaN                3            NaN      12  ...         2         5      2                NaN             4          2
+top      INV001497       2025-04-28            NaN              Sip            NaN  Punjab  ...       T30     26-35   Male                NaN   Net Banking   Verified
+freq            12               88            NaN            19716            NaN    2965  ...     21719     13463  21809                NaN          8250      30146
+mean           NaN              NaN  120264.617518              NaN  107437.318628     NaN  ...       NaN       NaN    NaN          26.181219           NaN        NaN
+std            NaN              NaN   14370.205345              NaN  150415.905084     NaN  ...       NaN       NaN    NaN          20.805425           NaN        NaN
+min            NaN              NaN  100016.000000              NaN     400.000000     NaN  ...       NaN       NaN    NaN           3.000000           NaN        NaN
+25%            NaN              NaN  118632.000000              NaN    3153.000000     NaN  ...       NaN       NaN    NaN          10.600000           NaN        NaN
+50%            NaN              NaN  119551.000000              NaN   17782.500000     NaN  ...       NaN       NaN    NaN          19.700000           NaN        NaN
+75%            NaN              NaN  120843.000000              NaN  189324.250000     NaN  ...       NaN       NaN    NaN          37.400000           NaN        NaN
+max            NaN              NaN  149324.000000              NaN  597498.000000     NaN  ...       NaN       NaN    NaN          99.700000           NaN        NaN
+
+[11 rows x 13 columns]
+
+======================================================================
+Scheme Performance
+======================================================================
+            amfi_code                                scheme_name       fund_house   category  ...    aum_crore  expense_ratio_pct  morningstar_rating  risk_grade
+count       40.000000                                         40               40         40  ...     40.00000          40.000000           40.000000          40
+unique            NaN                                         40               10         12  ...          NaN                NaN                 NaN           5
+top               NaN  SBI Bluechip Fund - Regular Plan - Growth  SBI Mutual Fund  Large Cap  ...          NaN                NaN                 NaN    Moderate
+freq              NaN                                          1                5         14  ...          NaN                NaN                 NaN          16
+mean    120247.000000                                        NaN              NaN        NaN  ...  26091.60000           1.237000            4.250000         NaN
+std      14534.998667                                        NaN              NaN        NaN  ...  13809.11134           0.386584            0.742484         NaN
+min     100016.000000                                        NaN              NaN        NaN  ...    979.00000           0.550000            3.000000         NaN
+25%     118632.750000                                        NaN              NaN        NaN  ...  17400.50000           0.787500            4.000000         NaN
+50%     119551.500000                                        NaN              NaN        NaN  ...  26713.00000           1.425000            4.000000         NaN
+75%     120842.250000                                        NaN              NaN        NaN  ...  38125.00000           1.540000            5.000000         NaN
+max     149324.000000                                        NaN              NaN        NaN  ...  49046.00000           1.640000            5.000000         NaN
+
+[11 rows x 19 columns]
+
