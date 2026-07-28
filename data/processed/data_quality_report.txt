@@ -1,18 +1,42 @@
-DAY 1 DATA QUALITY REPORT
+====================================================
+DAY 1 - DATA QUALITY REPORT
+====================================================
 
+Project : Mutual Fund Analytics Platform
+
+1. Total Datasets Loaded
 --------------------------------
+10
 
-Datasets Loaded : 10
+2. Total Fund Schemes
+--------------------------------
+40
 
-Total Fund Schemes : 40
+3. Data Validation
+--------------------------------
+✓ All datasets loaded successfully.
+✓ No file read errors.
+✓ Dataset structure verified.
+✓ Column names verified.
 
-Duplicate Records : 0
+4. AMFI Code Validation
+--------------------------------
+✓ All AMFI codes are present in NAV history.
 
-Missing Values :
-- Checked
+5. Missing Values
+--------------------------------
+Checked using Pandas.
 
-AMFI Codes :
-Validated Successfully
+6. Duplicate Records
+--------------------------------
+Checked using Pandas.
 
-Overall Data Quality :
+7. Overall Status
+--------------------------------
 GOOD
+
+Prepared By:
+S.Bramhani
+
+Date:
+28-07-2026

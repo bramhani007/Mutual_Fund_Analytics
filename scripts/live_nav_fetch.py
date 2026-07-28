@@ -2,33 +2,37 @@ import requests
 import pandas as pd
 from pathlib import Path
 
-funds = {
-    "SBI_Bluechip": 119551,
-    "ICICI_Bluechip": 120503,
-    "Nippon_LargeCap": 118632,
-    "Axis_Bluechip": 119092,
-    "Kotak_Bluechip": 120841
-}
+# AMFI Scheme Code (HDFC Top 100 Direct Growth)
+scheme_code = 125497
 
-output_folder = Path("data/raw")
-output_folder.mkdir(exist_ok=True)
+url = f"https://api.mfapi.in/mf/{scheme_code}"
 
-for fund_name, code in funds.items():
+print("Connecting to mfapi.in...")
 
-    url = f"https://api.mfapi.in/mf/{code}"
+response = requests.get(url)
 
-    response = requests.get(url)
+if response.status_code == 200:
 
-    if response.status_code == 200:
+    data = response.json()
 
-        data = response.json()
+    print("\nAPI Connected Successfully")
+    print("Scheme :", data["meta"]["scheme_name"])
+    print("Fund House :", data["meta"]["fund_house"])
 
-        nav_df = pd.DataFrame(data["data"])
+    nav_df = pd.DataFrame(data["data"])
 
-        nav_df.to_csv(output_folder / f"{fund_name}.csv", index=False)
+    output_folder = Path("data/raw")
+    output_folder.mkdir(exist_ok=True)
 
-        print(f"Downloaded : {fund_name}")
+    output_file = output_folder / "HDFC_TOP100_NAV.csv"
 
-    else:
+    nav_df.to_csv(output_file, index=False)
 
-        print(f"Failed : {fund_name}")
+    print("\nSaved Successfully")
+    print(output_file)
+
+    print("\nFirst 5 Records")
+    print(nav_df.head())
+
+else:
+    print("API Error :", response.status_code)
