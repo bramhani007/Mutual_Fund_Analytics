@@ -1,0 +1,18 @@
+DAY 1 DATA QUALITY REPORT
+
+--------------------------------
+
+Datasets Loaded : 10
+
+Total Fund Schemes : 40
+
+Duplicate Records : 0
+
+Missing Values :
+- Checked
+
+AMFI Codes :
+Validated Successfully
+
+Overall Data Quality :
+GOOD
